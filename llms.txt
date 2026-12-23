@@ -1,4 +1,4 @@
-# EsteiraAI
+# EsteirAI
 
 > Plataforma web onde múltiplas IAs trabalham em esteira com cargos definidos e fiscalização automática até a entrega atingir 100%.
 
@@ -18,4 +18,4 @@
 - Casos de uso: plano de ação, página de vendas e estratégia de conteúdo.
 
 ## Páginas
-- [EsteiraAI](https://pietroemiliano.github.io/esteiraai/): aplicativo e página de vendas.
+- [EsteirAI](https://pietroemiliano.github.io/esteiraai/): aplicativo e página de vendas.
