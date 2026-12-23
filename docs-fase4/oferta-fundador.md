@@ -1,4 +1,4 @@
-# Oferta Fundador EsteiraAI, copy completa
+# Oferta Fundador EsteirAI, copy completa
 
 Status: copy pronta para decisão. Nada está à venda enquanto os marcadores não forem preenchidos e o checkout não for testado com compra e reembolso reais.
 
@@ -11,14 +11,14 @@ Marcadores obrigatórios, preencher antes de publicar qualquer página de venda:
 Sua IA entrega bonito. Quem confere se está certo?
 
 ## Subheadline
-O EsteiraAI coloca IAs em cargos definidos, Arquiteto, Criador, Fiscal e Empacotador, e só entrega quando o Fiscal aprova 100% dos critérios. Sem fiscalização, entrega de IA é aposta. Com esteira, é processo.
+O EsteirAI coloca IAs em cargos definidos, Arquiteto, Criador, Fiscal e Empacotador, e só entrega quando o Fiscal aprova 100% dos critérios. Sem fiscalização, entrega de IA é aposta. Com esteira, é processo.
 
 ## A dor
 Você pede um texto, um roteiro, um plano ou um código. A IA devolve rápido, bem formatado e confiante. Aí você lê com calma e acha o furo: faltou um item, um número não bate, uma promessa não foi cumprida, um critério simples foi ignorado.
 
 O problema não é a IA escrever mal. O problema é ninguém conferir antes de entregar. Você vira o revisor de tudo, perde tempo caçando erro e ainda corre o risco de publicar algo que parecia pronto, mas não estava.
 
-O EsteiraAI resolve isso com divisão de trabalho. O Arquiteto transforma seu pedido em critérios claros. O Criador produz. O Fiscal audita item a item, reprova com instrução exata e devolve para correção. O Empacotador só entrega com 100%. Se não bater, a esteira pausa e avisa, em vez de fingir que está pronto.
+O EsteirAI resolve isso com divisão de trabalho. O Arquiteto transforma seu pedido em critérios claros. O Criador produz. O Fiscal audita item a item, reprova com instrução exata e devolve para correção. O Empacotador só entrega com 100%. Se não bater, a esteira pausa e avisa, em vez de fingir que está pronto.
 
 ## Como funciona, em 4 cargos
 1. Arquiteto: planeja e define os critérios de aceite do pedido

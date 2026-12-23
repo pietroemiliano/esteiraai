@@ -1,4 +1,4 @@
-# Roteiros de lançamento EsteiraAI
+# Roteiros de lançamento EsteirAI
 
 Regra: mostrar a demo real na tela, sem promessa de ganho e sem preço enquanto não houver decisão. Gravar em vertical 9:16, tela do site ocupando a maior parte do quadro, rosto pequeno no canto ou só voz. Legenda queimada em todas as falas.
 
@@ -11,10 +11,10 @@ Tema: IA entrega bonito, mas quem confere?
 | 4 a 12s | Demo rodando, primeira entrega aparece | Eu pedi uma entrega simples. Veio bem formatada, confiante, e reprovada: 74 de 100. | Primeira entrega: 74/100 |
 | 12 a 24s | Checklist do Fiscal, itens falhos destacados | O Fiscal auditou critério por critério, apontou o furo exato e devolveu para o Criador corrigir. | Fiscal reprova com instrução exata |
 | 24 a 31s | Nova versão aprovada, selo 100% | Segunda versão: 100%. Aí sim o Empacotador entregou. | Aprovado: 100% |
-| 31 a 35s | Site com botão da demo em destaque | Isso é o EsteiraAI. Demo grátis, sem chave. Link na bio. | Demo grátis, link na bio |
+| 31 a 35s | Site com botão da demo em destaque | Isso é o EsteirAI. Demo grátis, sem chave. Link na bio. | Demo grátis, link na bio |
 
 CTA falado e escrito: testa a demo grátis, link na bio.
-Legenda do post: Criei o EsteiraAI porque cansei de ser revisor de IA. São 4 cargos em esteira e um Fiscal que só aprova com 100%. A demo roda sem chave e mostra a entrega saindo de 74 para 100. Link na bio, me conta o que você testaria.
+Legenda do post: Criei o EsteirAI porque cansei de ser revisor de IA. São 4 cargos em esteira e um Fiscal que só aprova com 100%. A demo roda sem chave e mostra a entrega saindo de 74 para 100. Link na bio, me conta o que você testaria.
 
 ## Roteiro 2, a demo, 45 segundos
 Tema: de 74 para 100 sem reescrever nada na mão.
@@ -37,7 +37,7 @@ Tema: uma IA só não é equipe.
 | Tempo | Tela | Fala | Legenda na tela |
 | --- | --- | --- | --- |
 | 0 a 4s | Um card sozinho na tela, depois risca | Uma IA só não é equipe. É um funcionário sem chefe e sem revisor. | Uma IA só não é equipe |
-| 4 a 11s | Card Arquiteto acende | No EsteiraAI, o Arquiteto planeja e define o que é entrega boa. | 1. Arquiteto planeja |
+| 4 a 11s | Card Arquiteto acende | No EsteirAI, o Arquiteto planeja e define o que é entrega boa. | 1. Arquiteto planeja |
 | 11 a 17s | Card Criador acende | O Criador executa seguindo o plano. | 2. Criador executa |
 | 17 a 24s | Card Fiscal acende, nota 74 vira correção | O Fiscal audita, reprova o que está errado e manda corrigir com instrução exata. | 3. Fiscal audita e reprova |
 | 24 a 30s | Card Empacotador e selo 100% | O Empacotador só entrega com 100%. Demo grátis, link na bio. | 4. Empacotador entrega com 100% |

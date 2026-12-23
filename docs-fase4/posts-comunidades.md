@@ -1,4 +1,4 @@
-# Posts por canal, EsteiraAI
+# Posts por canal, EsteirAI
 
 Regra geral: participar antes de divulgar, respeitar a regra de cada comunidade, nada de spam, nada de mensagem em massa, nada de promessa de ganho. Declarar que é projeto próprio em todos os canais. Link oficial: https://pietroemiliano.github.io/esteiraai/
 
@@ -43,7 +43,7 @@ Pergunta sincera para quem usa IA no trabalho: fiscalização automática ajuda 
 Postar como fio numerado, um post por vez, imagem og-cover no primeiro.
 
 1/5 Sua IA entrega bonito. Mas quem confere se está certo?
-Eu cansei de ser revisor de IA e montei o EsteiraAI: uma esteira com 4 cargos e fiscalização automática até bater 100%.
+Eu cansei de ser revisor de IA e montei o EsteirAI: uma esteira com 4 cargos e fiscalização automática até bater 100%.
 
 2/5 Como funciona:
 Arquiteto define os critérios.
@@ -62,14 +62,14 @@ Crítica específica é o que mais ajuda agora.
 Enviar só para quem deu consentimento. Nada de lista comprada ou raspada.
 
 Assunto: Sua IA entrega bonito. Quem confere?
-Pré-header: Demo grátis do EsteiraAI, sem chave, de 74 para 100.
+Pré-header: Demo grátis do EsteirAI, sem chave, de 74 para 100.
 
 Corpo:
 Oi,
 
 Você já pediu algo para uma IA, recebeu uma entrega linda e, lendo com calma, achou o furo? Item faltando, número que não bate, critério ignorado. A IA escreve rápido. Quem confere é você, e aí o tempo ganho evapora.
 
-Foi para resolver isso que eu montei o EsteiraAI. Em vez de uma IA só fazendo tudo, o trabalho passa por uma esteira com cargos definidos:
+Foi para resolver isso que eu montei o EsteirAI. Em vez de uma IA só fazendo tudo, o trabalho passa por uma esteira com cargos definidos:
 
 Arquiteto define os critérios de aceite.
 Criador produz a entrega.
@@ -83,7 +83,7 @@ Você pode testar agora, grátis e sem chave: https://pietroemiliano.github.io/e
 Se testar, responde este e-mail me contando onde o Fiscal foi justo ou exagerado. É esse retorno que decide os próximos templates.
 
 Um abraço,
-Equipe EsteiraAI
+Equipe EsteirAI
 
 P.S. Para rodar seus projetos, você usa sua própria chave do Google AI Studio, salva só no seu navegador. A demo não pede chave nenhuma.
 

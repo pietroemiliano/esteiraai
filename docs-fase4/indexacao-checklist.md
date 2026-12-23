@@ -1,4 +1,4 @@
-# Indexação EsteiraAI, checklist Fase 4
+# Indexação EsteirAI, checklist Fase 4
 
 Objetivo: ser encontrado sem gastar. Cada item só marca depois de conferir ao vivo, com print ou link guardado. Endereço oficial: https://pietroemiliano.github.io/esteiraai/
 
@@ -48,7 +48,7 @@ Objetivo: ser encontrado sem gastar. Cada item só marca depois de conferir ao v
 - [ ] Google Search Console: adicionar a propriedade e enviar o sitemap
 - [ ] Search Console: inspecionar a URL principal e pedir indexação
 - [ ] Bing Webmaster Tools: importar do Search Console ou enviar o sitemap
-- [ ] Conferir indexação buscando pelo nome EsteiraAI e pelo endereço completo
+- [ ] Conferir indexação buscando pelo nome EsteirAI e pelo endereço completo
 - [ ] Anotar a data de envio do sitemap e a data da primeira indexação
 
 ## Conferir depois de publicar
